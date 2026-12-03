@@ -1,0 +1,5 @@
+# Data rights and attribution
+
+Luis Lopes and Luis Camarinha-Matos (1999), [Robot Execution Failures](https://doi.org/10.24432/C5M89N), UCI Machine Learning Repository. UCI records a [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) license. Keep this attribution with redistributed derivatives. Neither raw recordings nor external model files are bundled.
+
+We use LP1 (approach to grasp), LP5 (motion with part), and LP4 (approach to release). The original records have six integer force/torque channels over 15 time samples. The benchmark takes the third channel (Fz), keeping its published unit, and collapses all non-normal labels to failure. Across all splits there are 369 records and 5,535 Fz values. The exact SHA-256 and expected row counts and vocabulary are in `src/dataio.py`; only the published ASCII files with matching hashes are accepted. Source includes no subject identities, images, or human contact. Derivatives apply documented numerical record edits; no simulation accuracy is claimed.

@@ -1,0 +1,5 @@
+# Validation
+
+The split holds out complete UCI tasks: LP1 training, LP5 threshold selection, LP4 final evaluation. LP1 also supplies the IQR and cap; LP5 selects the smallest-margin tie-break after minimizing retained error at 75% or greater coverage. If no candidate qualifies, the report falls back to zero margin without claiming a feasible tuning result. No LP4 outcome is used to tune the model. The individual benchmark conditions are dependent; the pooled confidence bounds resample all conditions for the same LP4 case as a cluster. This does not establish coverage of other tasks or independently repeated runs.
+
+Use the benchmark card to see the trade-off when the same classifier is forced versus allowed to abstain. Conditions are clean, constant offset of half a training IQR, ramp of a training IQR, seeded two- or six-sample omission, and clipping at the training 97th percentile absolute magnitude. These are deliberate edits of existing records, not observations of sensor degradation or simulated contact. A physical transfer or slip-specific claim would require external ground truth and is out of scope.
