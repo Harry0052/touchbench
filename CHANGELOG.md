@@ -4,6 +4,10 @@ All notable changes to this repository are recorded here. The benchmark figures 
 
 ## Unreleased
 
+### Fixed
+
+- Round measured floats to 10 decimal places in `web/report.json`. The same logistic-regression scores otherwise differed in the last bits across GitHub runners, which failed the byte-for-byte report check. Counts and six-decimal figures are unchanged.
+
 ### Added
 
 - Static GitHub Pages demo. The first screen shows the LP4 holdout: ROC AUC 0.961, and a 0.5 threshold that calls all 117 traces failures. Scores are read from `report.json`.

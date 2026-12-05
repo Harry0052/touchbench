@@ -1,9 +1,15 @@
 from collections import Counter
 from pathlib import Path
 import json
+import os
 import sys
 import tempfile
 import unittest
+
+os.environ.setdefault("OMP_NUM_THREADS", "1")
+os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
+os.environ.setdefault("MKL_NUM_THREADS", "1")
+os.environ.setdefault("NUMEXPR_NUM_THREADS", "1")
 
 import numpy as np
 

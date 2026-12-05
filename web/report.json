@@ -22,22 +22,22 @@
       "decided": 117,
       "gatedErrors": 24,
       "coverage": 1.0,
-      "forcedError": 0.20512820512820512,
-      "gatedError": 0.20512820512820512,
+      "forcedError": 0.2051282051,
+      "gatedError": 0.2051282051,
       "reasons": {},
-      "scoreMin": 0.6050543983990292,
-      "scoreMax": 0.9999999999999682,
+      "scoreMin": 0.6050543984,
+      "scoreMax": 1.0,
       "intervals": {
         "forced": [
-          0.14189945306384225,
-          0.28710446104494924
+          0.1418994531,
+          0.287104461
         ],
         "gated": [
-          0.14189945306384225,
-          0.28710446104494924
+          0.1418994531,
+          0.287104461
         ],
         "coverage": [
-          0.9682107543372667,
+          0.9682107543,
           1.0
         ]
       }
@@ -47,26 +47,26 @@
       "forcedErrors": 24,
       "decided": 98,
       "gatedErrors": 9,
-      "coverage": 0.8376068376068376,
-      "forcedError": 0.20512820512820512,
-      "gatedError": 0.09183673469387756,
+      "coverage": 0.8376068376,
+      "forcedError": 0.2051282051,
+      "gatedError": 0.0918367347,
       "reasons": {
         "score near decision boundary": 19
       },
-      "scoreMin": 0.5092555170309729,
-      "scoreMax": 0.9999999999999531,
+      "scoreMin": 0.509255517,
+      "scoreMax": 1.0,
       "intervals": {
         "forced": [
-          0.14189945306384225,
-          0.28710446104494924
+          0.1418994531,
+          0.287104461
         ],
         "gated": [
-          0.04906921514558326,
-          0.1653960829129315
+          0.0490692151,
+          0.1653960829
         ],
         "coverage": [
-          0.7602472015785341,
-          0.8935019402389367
+          0.7602472016,
+          0.8935019402
         ]
       }
     },
@@ -76,22 +76,22 @@
       "decided": 117,
       "gatedErrors": 24,
       "coverage": 1.0,
-      "forcedError": 0.20512820512820512,
-      "gatedError": 0.20512820512820512,
+      "forcedError": 0.2051282051,
+      "gatedError": 0.2051282051,
       "reasons": {},
-      "scoreMin": 0.5810245124945179,
-      "scoreMax": 0.9999999999999163,
+      "scoreMin": 0.5810245125,
+      "scoreMax": 1.0,
       "intervals": {
         "forced": [
-          0.14189945306384225,
-          0.28710446104494924
+          0.1418994531,
+          0.287104461
         ],
         "gated": [
-          0.14189945306384225,
-          0.28710446104494924
+          0.1418994531,
+          0.287104461
         ],
         "coverage": [
-          0.9682107543372667,
+          0.9682107543,
           1.0
         ]
       }
@@ -102,22 +102,22 @@
       "decided": 117,
       "gatedErrors": 24,
       "coverage": 1.0,
-      "forcedError": 0.20512820512820512,
-      "gatedError": 0.20512820512820512,
+      "forcedError": 0.2051282051,
+      "gatedError": 0.2051282051,
       "reasons": {},
-      "scoreMin": 0.599895132337489,
-      "scoreMax": 0.9999999999999671,
+      "scoreMin": 0.5998951323,
+      "scoreMax": 1.0,
       "intervals": {
         "forced": [
-          0.14189945306384225,
-          0.28710446104494924
+          0.1418994531,
+          0.287104461
         ],
         "gated": [
-          0.14189945306384225,
-          0.28710446104494924
+          0.1418994531,
+          0.287104461
         ],
         "coverage": [
-          0.9682107543372667,
+          0.9682107543,
           1.0
         ]
       }
@@ -128,22 +128,22 @@
       "decided": 0,
       "gatedErrors": 0,
       "coverage": 0.0,
-      "forcedError": 0.20512820512820512,
+      "forcedError": 0.2051282051,
       "gatedError": null,
       "reasons": {
         "missing samples": 117
       },
-      "scoreMin": 0.5842454625974052,
-      "scoreMax": 0.9999999999999822,
+      "scoreMin": 0.5842454626,
+      "scoreMax": 1.0,
       "intervals": {
         "forced": [
-          0.14189945306384225,
-          0.28710446104494924
+          0.1418994531,
+          0.287104461
         ],
         "gated": null,
         "coverage": [
           0.0,
-          0.03178924566273338
+          0.0317892457
         ]
       }
     },
@@ -152,26 +152,26 @@
       "forcedErrors": 24,
       "decided": 102,
       "gatedErrors": 24,
-      "coverage": 0.8717948717948718,
-      "forcedError": 0.20512820512820512,
-      "gatedError": 0.23529411764705882,
+      "coverage": 0.8717948718,
+      "forcedError": 0.2051282051,
+      "gatedError": 0.2352941176,
       "reasons": {
         "cap plateau": 15
       },
-      "scoreMin": 0.6050543983990292,
-      "scoreMax": 0.9999984835890978,
+      "scoreMin": 0.6050543984,
+      "scoreMax": 0.9999984836,
       "intervals": {
         "forced": [
-          0.14189945306384225,
-          0.28710446104494924
+          0.1418994531,
+          0.287104461
         ],
         "gated": [
-          0.16352093227112996,
-          0.32628201827699754
+          0.1635209323,
+          0.3262820183
         ],
         "coverage": [
-          0.7992079625528664,
-          0.920743624005614
+          0.7992079626,
+          0.920743624
         ]
       }
     }
@@ -181,9 +181,9 @@
     "forcedErrors": 144,
     "decided": 551,
     "gatedErrors": 105,
-    "coverage": 0.7849002849002849,
-    "forcedError": 0.20512820512820512,
-    "gatedError": 0.19056261343012704,
+    "coverage": 0.7849002849,
+    "forcedError": 0.2051282051,
+    "gatedError": 0.1905626134,
     "reasons": {
       "cap plateau": 15,
       "missing samples": 117,
@@ -191,24 +191,24 @@
     },
     "intervals": {
       "forced": [
-        0.13675213675213677,
-        0.28205128205128205
+        0.1367521368,
+        0.2820512821
       ],
       "coverage": [
-        0.7720797720797721,
-        0.7977207977207977
+        0.7720797721,
+        0.7977207977
       ],
       "gated": [
-        0.12410071942446044,
-        0.2595978062157221
+        0.1241007194,
+        0.2595978062
       ],
       "difference": [
-        -0.02280608739972521,
-        -0.006313307583725003
+        -0.0228060874,
+        -0.0063133076
       ]
     },
-    "scoreMin": 0.5092555170309729,
-    "scoreMax": 0.9999999999999822
+    "scoreMin": 0.509255517,
+    "scoreMax": 1.0
   },
   "settings": {
     "iqr": 177.25,
@@ -220,717 +220,717 @@
       "lp5": "0f327415504dccec9509a84f6fa7aea9ebc28e5fa85f2f00933c90565d51108d"
     }
   },
-  "tuningCoverage": 0.7591463414634146,
+  "tuningCoverage": 0.7591463415,
   "cleanScores": {
     "failureLabels": 93,
     "forcedFailureCalls": 117,
-    "alwaysFailureError": 0.20512820512820518,
-    "auc": 0.960573476702509,
-    "averagePrecision": 0.9910122284277139,
-    "brier": 0.13083675476491916
+    "alwaysFailureError": 0.2051282051,
+    "auc": 0.9605734767,
+    "averagePrecision": 0.9910122284,
+    "brier": 0.1308367548
   },
   "cleanCases": [
     {
       "case": "lp4-001",
       "label": "normal",
       "failure": false,
-      "score": 0.6123028738067814
+      "score": 0.6123028738
     },
     {
       "case": "lp4-002",
       "label": "normal",
       "failure": false,
-      "score": 0.6114894620594241
+      "score": 0.6114894621
     },
     {
       "case": "lp4-003",
       "label": "normal",
       "failure": false,
-      "score": 0.6191876951499368
+      "score": 0.6191876951
     },
     {
       "case": "lp4-004",
       "label": "normal",
       "failure": false,
-      "score": 0.605767405682939
+      "score": 0.6057674057
     },
     {
       "case": "lp4-005",
       "label": "normal",
       "failure": false,
-      "score": 0.6214515194237222
+      "score": 0.6214515194
     },
     {
       "case": "lp4-006",
       "label": "normal",
       "failure": false,
-      "score": 0.6130463585112171
+      "score": 0.6130463585
     },
     {
       "case": "lp4-007",
       "label": "normal",
       "failure": false,
-      "score": 0.6280237847568558
+      "score": 0.6280237848
     },
     {
       "case": "lp4-008",
       "label": "normal",
       "failure": false,
-      "score": 0.6226065659367448
+      "score": 0.6226065659
     },
     {
       "case": "lp4-009",
       "label": "normal",
       "failure": false,
-      "score": 0.6104789466509417
+      "score": 0.6104789467
     },
     {
       "case": "lp4-010",
       "label": "normal",
       "failure": false,
-      "score": 0.641879218541468
+      "score": 0.6418792185
     },
     {
       "case": "lp4-011",
       "label": "normal",
       "failure": false,
-      "score": 0.6279451053722658
+      "score": 0.6279451054
     },
     {
       "case": "lp4-012",
       "label": "normal",
       "failure": false,
-      "score": 0.6293677972427953
+      "score": 0.6293677972
     },
     {
       "case": "lp4-013",
       "label": "normal",
       "failure": false,
-      "score": 0.6293527535712067
+      "score": 0.6293527536
     },
     {
       "case": "lp4-014",
       "label": "normal",
       "failure": false,
-      "score": 0.631005996282026
+      "score": 0.6310059963
     },
     {
       "case": "lp4-015",
       "label": "normal",
       "failure": false,
-      "score": 0.6321870988374758
+      "score": 0.6321870988
     },
     {
       "case": "lp4-016",
       "label": "normal",
       "failure": false,
-      "score": 0.6332118159267716
+      "score": 0.6332118159
     },
     {
       "case": "lp4-017",
       "label": "normal",
       "failure": false,
-      "score": 0.6050543983990292
+      "score": 0.6050543984
     },
     {
       "case": "lp4-018",
       "label": "normal",
       "failure": false,
-      "score": 0.61623980166884
+      "score": 0.6162398017
     },
     {
       "case": "lp4-019",
       "label": "normal",
       "failure": false,
-      "score": 0.6242027749740583
+      "score": 0.624202775
     },
     {
       "case": "lp4-020",
       "label": "normal",
       "failure": false,
-      "score": 0.6141069237817112
+      "score": 0.6141069238
     },
     {
       "case": "lp4-021",
       "label": "normal",
       "failure": false,
-      "score": 0.6187340667724184
+      "score": 0.6187340668
     },
     {
       "case": "lp4-022",
       "label": "normal",
       "failure": false,
-      "score": 0.6151624032679487
+      "score": 0.6151624033
     },
     {
       "case": "lp4-023",
       "label": "normal",
       "failure": false,
-      "score": 0.6250430852793732
+      "score": 0.6250430853
     },
     {
       "case": "lp4-024",
       "label": "normal",
       "failure": false,
-      "score": 0.6187086940548318
+      "score": 0.6187086941
     },
     {
       "case": "lp4-025",
       "label": "collision",
       "failure": true,
-      "score": 0.731376703683624
+      "score": 0.7313767037
     },
     {
       "case": "lp4-026",
       "label": "collision",
       "failure": true,
-      "score": 0.7468767571822091
+      "score": 0.7468767572
     },
     {
       "case": "lp4-027",
       "label": "collision",
       "failure": true,
-      "score": 0.6631167315391476
+      "score": 0.6631167315
     },
     {
       "case": "lp4-028",
       "label": "collision",
       "failure": true,
-      "score": 0.6637428774374704
+      "score": 0.6637428774
     },
     {
       "case": "lp4-029",
       "label": "collision",
       "failure": true,
-      "score": 0.672020701122259
+      "score": 0.6720207011
     },
     {
       "case": "lp4-030",
       "label": "collision",
       "failure": true,
-      "score": 0.6463101234101596
+      "score": 0.6463101234
     },
     {
       "case": "lp4-031",
       "label": "collision",
       "failure": true,
-      "score": 0.6497144044065367
+      "score": 0.6497144044
     },
     {
       "case": "lp4-032",
       "label": "collision",
       "failure": true,
-      "score": 0.6523786654832673
+      "score": 0.6523786655
     },
     {
       "case": "lp4-033",
       "label": "collision",
       "failure": true,
-      "score": 0.6602694931482851
+      "score": 0.6602694931
     },
     {
       "case": "lp4-034",
       "label": "collision",
       "failure": true,
-      "score": 0.6944092863539751
+      "score": 0.6944092864
     },
     {
       "case": "lp4-035",
       "label": "collision",
       "failure": true,
-      "score": 0.9420509578640655
+      "score": 0.9420509579
     },
     {
       "case": "lp4-036",
       "label": "collision",
       "failure": true,
-      "score": 0.7327166960858137
+      "score": 0.7327166961
     },
     {
       "case": "lp4-037",
       "label": "collision",
       "failure": true,
-      "score": 0.6564040028961408
+      "score": 0.6564040029
     },
     {
       "case": "lp4-038",
       "label": "collision",
       "failure": true,
-      "score": 0.6657192926936211
+      "score": 0.6657192927
     },
     {
       "case": "lp4-039",
       "label": "collision",
       "failure": true,
-      "score": 0.6267153874728715
+      "score": 0.6267153875
     },
     {
       "case": "lp4-040",
       "label": "collision",
       "failure": true,
-      "score": 0.8054601137704036
+      "score": 0.8054601138
     },
     {
       "case": "lp4-041",
       "label": "collision",
       "failure": true,
-      "score": 0.6422059655662955
+      "score": 0.6422059656
     },
     {
       "case": "lp4-042",
       "label": "collision",
       "failure": true,
-      "score": 0.6058340384932117
+      "score": 0.6058340385
     },
     {
       "case": "lp4-043",
       "label": "collision",
       "failure": true,
-      "score": 0.863908922712783
+      "score": 0.8639089227
     },
     {
       "case": "lp4-044",
       "label": "collision",
       "failure": true,
-      "score": 0.6071840835087704
+      "score": 0.6071840835
     },
     {
       "case": "lp4-045",
       "label": "collision",
       "failure": true,
-      "score": 0.731376703683624
+      "score": 0.7313767037
     },
     {
       "case": "lp4-046",
       "label": "collision",
       "failure": true,
-      "score": 0.6650192772478803
+      "score": 0.6650192772
     },
     {
       "case": "lp4-047",
       "label": "collision",
       "failure": true,
-      "score": 0.6332059958064717
+      "score": 0.6332059958
     },
     {
       "case": "lp4-048",
       "label": "collision",
       "failure": true,
-      "score": 0.6717985824931582
+      "score": 0.6717985825
     },
     {
       "case": "lp4-049",
       "label": "collision",
       "failure": true,
-      "score": 0.6482843188901037
+      "score": 0.6482843189
     },
     {
       "case": "lp4-050",
       "label": "collision",
       "failure": true,
-      "score": 0.7022617102931553
+      "score": 0.7022617103
     },
     {
       "case": "lp4-051",
       "label": "collision",
       "failure": true,
-      "score": 0.6437190024343225
+      "score": 0.6437190024
     },
     {
       "case": "lp4-052",
       "label": "collision",
       "failure": true,
-      "score": 0.7564096462821606
+      "score": 0.7564096463
     },
     {
       "case": "lp4-053",
       "label": "collision",
       "failure": true,
-      "score": 0.6876067291954078
+      "score": 0.6876067292
     },
     {
       "case": "lp4-054",
       "label": "obstruction",
       "failure": true,
-      "score": 0.999999999992714
+      "score": 1.0
     },
     {
       "case": "lp4-055",
       "label": "collision",
       "failure": true,
-      "score": 0.9978355240594391
+      "score": 0.9978355241
     },
     {
       "case": "lp4-056",
       "label": "obstruction",
       "failure": true,
-      "score": 0.9999999999992919
+      "score": 1.0
     },
     {
       "case": "lp4-057",
       "label": "obstruction",
       "failure": true,
-      "score": 0.9999999916851808
+      "score": 0.9999999917
     },
     {
       "case": "lp4-058",
       "label": "obstruction",
       "failure": true,
-      "score": 0.9999997050055358
+      "score": 0.999999705
     },
     {
       "case": "lp4-059",
       "label": "obstruction",
       "failure": true,
-      "score": 0.9999999999941154
+      "score": 1.0
     },
     {
       "case": "lp4-060",
       "label": "collision",
       "failure": true,
-      "score": 0.9999974330049807
+      "score": 0.999997433
     },
     {
       "case": "lp4-061",
       "label": "collision",
       "failure": true,
-      "score": 0.9998739111877377
+      "score": 0.9998739112
     },
     {
       "case": "lp4-062",
       "label": "collision",
       "failure": true,
-      "score": 0.9823422372888057
+      "score": 0.9823422373
     },
     {
       "case": "lp4-063",
       "label": "obstruction",
       "failure": true,
-      "score": 0.9999999759420125
+      "score": 0.9999999759
     },
     {
       "case": "lp4-064",
       "label": "obstruction",
       "failure": true,
-      "score": 0.9999999998553171
+      "score": 0.9999999999
     },
     {
       "case": "lp4-065",
       "label": "obstruction",
       "failure": true,
-      "score": 0.9999999993153854
+      "score": 0.9999999993
     },
     {
       "case": "lp4-066",
       "label": "obstruction",
       "failure": true,
-      "score": 0.9999998461272893
+      "score": 0.9999998461
     },
     {
       "case": "lp4-067",
       "label": "obstruction",
       "failure": true,
-      "score": 0.7863329009653949
+      "score": 0.786332901
     },
     {
       "case": "lp4-068",
       "label": "collision",
       "failure": true,
-      "score": 0.9784578813046348
+      "score": 0.9784578813
     },
     {
       "case": "lp4-069",
       "label": "obstruction",
       "failure": true,
-      "score": 0.9999999847417829
+      "score": 0.9999999847
     },
     {
       "case": "lp4-070",
       "label": "collision",
       "failure": true,
-      "score": 0.7343190916229141
+      "score": 0.7343190916
     },
     {
       "case": "lp4-071",
       "label": "obstruction",
       "failure": true,
-      "score": 0.9999999989112933
+      "score": 0.9999999989
     },
     {
       "case": "lp4-072",
       "label": "collision",
       "failure": true,
-      "score": 0.8335110390093551
+      "score": 0.833511039
     },
     {
       "case": "lp4-073",
       "label": "obstruction",
       "failure": true,
-      "score": 0.9999999999913656
+      "score": 1.0
     },
     {
       "case": "lp4-074",
       "label": "obstruction",
       "failure": true,
-      "score": 0.9825627037266889
+      "score": 0.9825627037
     },
     {
       "case": "lp4-075",
       "label": "collision",
       "failure": true,
-      "score": 0.8254459255474105
+      "score": 0.8254459255
     },
     {
       "case": "lp4-076",
       "label": "obstruction",
       "failure": true,
-      "score": 0.9999999999999682
+      "score": 1.0
     },
     {
       "case": "lp4-077",
       "label": "collision",
       "failure": true,
-      "score": 0.652785488462828
+      "score": 0.6527854885
     },
     {
       "case": "lp4-078",
       "label": "obstruction",
       "failure": true,
-      "score": 0.9999999998867097
+      "score": 0.9999999999
     },
     {
       "case": "lp4-079",
       "label": "collision",
       "failure": true,
-      "score": 0.7218120564053786
+      "score": 0.7218120564
     },
     {
       "case": "lp4-080",
       "label": "obstruction",
       "failure": true,
-      "score": 0.9999999999996585
+      "score": 1.0
     },
     {
       "case": "lp4-081",
       "label": "collision",
       "failure": true,
-      "score": 0.9988840147898143
+      "score": 0.9988840148
     },
     {
       "case": "lp4-082",
       "label": "collision",
       "failure": true,
-      "score": 0.9905445778184707
+      "score": 0.9905445778
     },
     {
       "case": "lp4-083",
       "label": "collision",
       "failure": true,
-      "score": 0.9052083646298967
+      "score": 0.9052083646
     },
     {
       "case": "lp4-084",
       "label": "collision",
       "failure": true,
-      "score": 0.8345798270495777
+      "score": 0.834579827
     },
     {
       "case": "lp4-085",
       "label": "obstruction",
       "failure": true,
-      "score": 0.9999987787199922
+      "score": 0.9999987787
     },
     {
       "case": "lp4-086",
       "label": "obstruction",
       "failure": true,
-      "score": 0.9999999809608991
+      "score": 0.999999981
     },
     {
       "case": "lp4-087",
       "label": "obstruction",
       "failure": true,
-      "score": 0.9999999999731788
+      "score": 1.0
     },
     {
       "case": "lp4-088",
       "label": "collision",
       "failure": true,
-      "score": 0.7315730126011277
+      "score": 0.7315730126
     },
     {
       "case": "lp4-089",
       "label": "collision",
       "failure": true,
-      "score": 0.7073389411361934
+      "score": 0.7073389411
     },
     {
       "case": "lp4-090",
       "label": "collision",
       "failure": true,
-      "score": 0.8773088765251635
+      "score": 0.8773088765
     },
     {
       "case": "lp4-091",
       "label": "collision",
       "failure": true,
-      "score": 0.7017801732894122
+      "score": 0.7017801733
     },
     {
       "case": "lp4-092",
       "label": "collision",
       "failure": true,
-      "score": 0.8913922695601123
+      "score": 0.8913922696
     },
     {
       "case": "lp4-093",
       "label": "collision",
       "failure": true,
-      "score": 0.6934059746387463
+      "score": 0.6934059746
     },
     {
       "case": "lp4-094",
       "label": "collision",
       "failure": true,
-      "score": 0.8509493111731404
+      "score": 0.8509493112
     },
     {
       "case": "lp4-095",
       "label": "collision",
       "failure": true,
-      "score": 0.7117717710589941
+      "score": 0.7117717711
     },
     {
       "case": "lp4-096",
       "label": "collision",
       "failure": true,
-      "score": 0.6984491290248388
+      "score": 0.698449129
     },
     {
       "case": "lp4-097",
       "label": "obstruction",
       "failure": true,
-      "score": 0.9999992173918218
+      "score": 0.9999992174
     },
     {
       "case": "lp4-098",
       "label": "collision",
       "failure": true,
-      "score": 0.7060212140586424
+      "score": 0.7060212141
     },
     {
       "case": "lp4-099",
       "label": "collision",
       "failure": true,
-      "score": 0.979854801836537
+      "score": 0.9798548018
     },
     {
       "case": "lp4-100",
       "label": "collision",
       "failure": true,
-      "score": 0.8111902160158992
+      "score": 0.811190216
     },
     {
       "case": "lp4-101",
       "label": "collision",
       "failure": true,
-      "score": 0.6498798062779393
+      "score": 0.6498798063
     },
     {
       "case": "lp4-102",
       "label": "collision",
       "failure": true,
-      "score": 0.6447903501754626
+      "score": 0.6447903502
     },
     {
       "case": "lp4-103",
       "label": "collision",
       "failure": true,
-      "score": 0.6400539377362964
+      "score": 0.6400539377
     },
     {
       "case": "lp4-104",
       "label": "collision",
       "failure": true,
-      "score": 0.6375162771397856
+      "score": 0.6375162771
     },
     {
       "case": "lp4-105",
       "label": "collision",
       "failure": true,
-      "score": 0.6529669362892007
+      "score": 0.6529669363
     },
     {
       "case": "lp4-106",
       "label": "collision",
       "failure": true,
-      "score": 0.6445683358882454
+      "score": 0.6445683359
     },
     {
       "case": "lp4-107",
       "label": "collision",
       "failure": true,
-      "score": 0.6665022276852036
+      "score": 0.6665022277
     },
     {
       "case": "lp4-108",
       "label": "collision",
       "failure": true,
-      "score": 0.6732993879412709
+      "score": 0.6732993879
     },
     {
       "case": "lp4-109",
       "label": "collision",
       "failure": true,
-      "score": 0.627856236322758
+      "score": 0.6278562363
     },
     {
       "case": "lp4-110",
       "label": "collision",
       "failure": true,
-      "score": 0.8173168948953707
+      "score": 0.8173168949
     },
     {
       "case": "lp4-111",
       "label": "collision",
       "failure": true,
-      "score": 0.6536626114065153
+      "score": 0.6536626114
     },
     {
       "case": "lp4-112",
       "label": "collision",
       "failure": true,
-      "score": 0.65684596462629
+      "score": 0.6568459646
     },
     {
       "case": "lp4-113",
       "label": "collision",
       "failure": true,
-      "score": 0.6693667200354758
+      "score": 0.66936672
     },
     {
       "case": "lp4-114",
       "label": "collision",
       "failure": true,
-      "score": 0.6389237209724773
+      "score": 0.638923721
     },
     {
       "case": "lp4-115",
       "label": "collision",
       "failure": true,
-      "score": 0.6214417660238688
+      "score": 0.621441766
     },
     {
       "case": "lp4-116",
       "label": "collision",
       "failure": true,
-      "score": 0.6232385149575671
+      "score": 0.623238515
     },
     {
       "case": "lp4-117",
       "label": "collision",
       "failure": true,
-      "score": 0.6344216957607873
+      "score": 0.6344216958
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Validation
 
-Numbers below come from `python src/bench.py` on the SHA-256-checked UCI files. `tests/test_bench.py` requires `web/report.json` and `web/scorecard.csv` to match a fresh run byte for byte. There is no simulated trace in this benchmark, so there is no simulation-error metric. The five edits are arithmetic changes to real LP4 records, used as pipeline stress checks.
+Numbers below come from `python src/bench.py` on the SHA-256-checked UCI files. `tests/test_bench.py` requires `web/report.json` and `web/scorecard.csv` to match a fresh run byte for byte. The JSON writer rounds each measured float to 10 decimal places before saving. Two GitHub runners otherwise disagree in the last bits of the same logistic-regression scores. That rounding does not change the integer counts or the six-decimal figures in this file. There is no simulated trace in this benchmark, so there is no simulation-error metric. The five edits are arithmetic changes to real LP4 records, used as pipeline stress checks.
 
 ## Holdout headline (LP4, 117 cases, clean)
 
