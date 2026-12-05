@@ -1,4 +1,10 @@
 """One-axis measured bench traces plus explicit, nonphysical record stress edits."""
+import os
+os.environ.setdefault("OMP_NUM_THREADS", "1")
+os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
+os.environ.setdefault("MKL_NUM_THREADS", "1")
+os.environ.setdefault("NUMEXPR_NUM_THREADS", "1")
+
 import argparse
 import csv
 import json
@@ -13,6 +19,20 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
 from dataio import EVIDENCE, load
+
+PLACES = 10
+
+def quantize(value, places=PLACES):
+    """Round measured floats so the published card is stable across CPUs."""
+    if isinstance(value, bool):
+        return value
+    if isinstance(value, (float, np.floating)):
+        return round(float(value), places)
+    if isinstance(value, dict):
+        return {key: quantize(item, places) for key, item in value.items()}
+    if isinstance(value, (list, tuple)):
+        return [quantize(item, places) for item in value]
+    return value
 
 KINDS = ("clean", "bias", "drift", "missing-2", "missing-6", "capped")
 TRAIN, TUNE, HOLDOUT = "lp1", "lp5", "lp4"
@@ -146,6 +166,8 @@ def report(records, out, timing=False):
     output = {}
     for kind, rows in holdout.items():
         stats = aggregate(rows, margin)
+        stats["scoreMin"] = float(min(row["score"] for row in rows))
+        stats["scoreMax"] = float(max(row["score"] for row in rows))
         stats["intervals"] = {
             "forced": wilson(stats["forcedErrors"], stats["n"]),
             "gated": wilson(stats["gatedErrors"], stats["decided"]),
@@ -154,13 +176,18 @@ def report(records, out, timing=False):
         output[kind] = stats
     clean = holdout["clean"]
     truth, probability = [r["failure"] for r in clean], [r["score"] for r in clean]
+    all_rows = [row for kind in KINDS for row in holdout[kind]]
+    combined["scoreMin"] = float(min(row["score"] for row in all_rows))
+    combined["scoreMax"] = float(max(row["score"] for row in all_rows))
     result = {"seed": SEED, "split": {role: {"file": key, "cases": len(records[key])}
                 for role, key in (("train", TRAIN), ("tune", TUNE), ("holdout", HOLDOUT))},
               "source": "https://doi.org/10.24432/C5M89N", "edits": output, "combined": combined,
               "settings": {"iqr": scale, "cap": rail, "margin": margin, "sourceFileSha256": {k:v[1] for k,v in EVIDENCE.items()}},
               "tuningCoverage": tune_score["coverage"],
-              "cleanScores": {"failureLabels": sum(truth), "forcedFailureCalls": sum(row["forced"] for row in clean), "alwaysFailureError": 1 - sum(truth) / len(truth), "auc": float(roc_auc_score(truth, probability)), "averagePrecision": float(average_precision_score(truth, probability)), "brier": float(brier_score_loss(truth, probability))}}
+              "cleanScores": {"failureLabels": sum(truth), "forcedFailureCalls": sum(row["forced"] for row in clean), "alwaysFailureError": 1 - sum(truth) / len(truth), "auc": float(roc_auc_score(truth, probability)), "averagePrecision": float(average_precision_score(truth, probability)), "brier": float(brier_score_loss(truth, probability))},
+              "cleanCases": [{"case": row["case"], "label": row["label"], "failure": row["failure"], "score": row["score"]} for row in clean]}
     out.mkdir(parents=True, exist_ok=True)
+    result = quantize(result)
     (out / "report.json").write_text(json.dumps(result, indent=2, allow_nan=False) + "\n", encoding="utf-8")
     with (out / "scorecard.csv").open("w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)

@@ -1,0 +1,10 @@
+{
+  "name": "touchbench",
+  "private": true,
+  "type": "module",
+  "description": "Offline benchmark for abstention on recorded robot force traces.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

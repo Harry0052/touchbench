@@ -1,0 +1,17 @@
+name: Change proposal
+description: A change to the benchmark, the page, or the docs.
+title: "proposal: "
+body:
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: If the change would add or replace data, name the public source, licence, and how the result would be reproduced. Do not propose invented measurements.
+    validations:
+      required: true

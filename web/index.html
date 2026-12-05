@@ -3,46 +3,89 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Measured benchtop force recordings, reproducible record edits, and a comparison of always-classify and quality-gated decisions.">
+<meta name="description" content="TouchBench holdout on UCI Robot Execution Failures LP4: ROC AUC 0.961, and a 0.5 threshold that calls all 117 traces failures.">
+<meta name="theme-color" content="#f3f0e8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'">
-<title>TouchBench · Offline Force Benchmark</title>
+<title>TouchBench · When a force classifier should abstain</title>
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./style.css">
-<script type="module" src="./app.mjs"></script>
+<script type="module" src="./app.js"></script>
 </head>
 <body>
-<a class="skip" href="#conditions">Skip to benchmark results</a>
-<header><div class="frame nav"><strong>TouchBench<span>.</span></strong><a href="#method">Method and sources</a></div></header>
+<a class="skip" href="#finding">Skip to the measured result</a>
+<header>
+  <div class="frame nav">
+    <a class="wordmark" href="./">TouchBench</a>
+    <nav aria-label="Page">
+      <a href="#conditions">Conditions</a>
+      <a href="#method">Method</a>
+      <a href="https://github.com/Harry0052/touchbench">Code</a>
+    </nav>
+  </div>
+</header>
 <main class="frame">
 <section class="hero">
-<p class="eyebrow">OFFLINE ROBOTICS / BENCHMARK CARD</p>
-<h1>When should<br>the model abstain?</h1>
-<p>Compare a forced classifier with the same model that can withhold a decision. Measured force traces, deterministic changes to the records, and a held-out task.</p>
-<p class="note">Robot failure labels, not slip labels. No live robot control, physical transfer claims, or safety certification.</p>
+<p class="eyebrow">Offline benchmark · recorded benchtop force</p>
+<h1>When should the model abstain?</h1>
+<p class="lede">A logistic regression trained on one UCI robot task and scored on another. The ranking can look strong while the operating threshold never says normal.</p>
+</section>
+<section class="finding" id="finding" aria-labelledby="finding-title">
+<p class="eyebrow" id="finding-title">Held-out result</p>
+<p id="finding-lead">Loading the measured result…</p>
+<div class="stats" id="finding-stats"></div>
+<p id="finding-source" class="source"></p>
+<p class="limit">Labels are the dataset’s normal-versus-failure marks, not slip. The six conditions edit recorded numbers; they are not a sensor-failure model. This page is not a safety case.</p>
+<noscript><p>JavaScript is required to read report.json. The checked-in holdout card is ROC AUC 0.961, with the 0.5 threshold calling 117 of 117 LP4 traces failures.</p></noscript>
+</section>
+<section class="card" aria-labelledby="strip-title">
+<div class="section-head">
+<p class="eyebrow">Figure · clean LP4 only</p>
+<h2 id="strip-title">Where the 117 scores sit</h2>
+</div>
+<p class="legend"><span class="swatch normal"></span>Normal, above the axis <span class="swatch failure"></span>Failure, below the axis</p>
+<p id="strip-note"></p>
+<div id="strip"></div>
 </section>
 <section id="conditions" class="card" aria-labelledby="comparison">
 <div class="topline">
-<div><p class="eyebrow">UNSEEN TASK RESULT</p><h2 id="comparison">Error and coverage</h2></div>
-<div><label for="condition">Evaluation condition</label>
+<div>
+<p class="eyebrow">Same 117 cases, six record edits</p>
+<h2 id="comparison">Error and coverage</h2>
+</div>
+<div>
+<label for="condition">Evaluation condition</label>
 <select id="condition" disabled>
-<option value="all">All conditions</option><option value="clean">Clean recordings</option><option value="bias">Added constant bias</option><option value="drift">Added ramp</option><option value="missing-2">Two omitted samples</option><option value="missing-6">Six omitted samples</option><option value="capped">Numerical cap</option>
-</select></div>
+<option value="all">All conditions</option>
+<option value="clean">Clean recordings</option>
+<option value="bias">Added constant bias</option>
+<option value="drift">Added ramp</option>
+<option value="missing-2">Two omitted samples</option>
+<option value="missing-6">Six omitted samples</option>
+<option value="capped">Numerical cap</option>
+</select>
+</div>
 </div>
 <p id="status" role="status">Loading benchmark…</p>
 <div class="metrics" id="metrics"></div>
 <p id="detail"></p>
 <p id="reasons"></p>
 <p id="interval"></p>
-<a download href="./scorecard.csv">Download scorecard CSV</a>
+<div class="table-wrap" id="compare"></div>
+<p class="download"><a download href="./scorecard.csv">Download scorecard CSV</a></p>
 </section>
 <section id="method" class="card" aria-labelledby="method-title">
+<p class="eyebrow">Method</p>
 <h2 id="method-title">What is being measured?</h2>
 <p id="split"></p>
 <p id="scores"></p>
-<p>Forced output uses every trace. The quality gate withholds traces with too many missing samples, a repeated value at the numeric cap, or a score close to the classification boundary. The retained rows are not the same population as the forced model’s full set, so their error rates answer different questions.</p>
-<p>Post-recording edits are stress checks of the software pipeline, not models of hardware or actual slip. All stacked conditions reuse the same held-out traces. Per-condition intervals use a binomial approximation; the combined interval resamples complete cases rather than treating copies as independent.</p>
-<p><strong>Data attribution:</strong> Luis Lopes and Luis Camarinha-Matos, <a href="https://doi.org/10.24432/C5M89N">Robot Execution Failures</a>, UCI Machine Learning Repository, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. TouchBench uses the Fz channel in published integer units only.</p>
+<p>Each trace contributes five features from the Fz channel: mean, standard deviation, peak to peak, mean absolute step, and a centred slope. A standardised logistic regression is fit on LP1 only. The forced decision is score at least 0.5. The gate withholds a trace with three or more missing samples, three or more samples sitting on the training cap, or a score within the tuned margin of 0.5. LP5 chooses that margin. LP4 is never used to fit or tune.</p>
+<p>Forced output uses every trace. Retained-error and all-rows error summarise different sets, so a lower gated error is not a claim that the gate repaired the same decisions. Post-recording edits are stress checks of this pipeline, not observations of hardware degradation or slip.</p>
+<p>The numbers on this page are read from <a href="./report.json">report.json</a>. <code>python src/bench.py</code> rewrites that file, and the unit test requires the checked-in copy to match a fresh run byte for byte.</p>
+<p><strong>Data attribution:</strong> Luis Lopes and Luis Camarinha-Matos, <a href="https://doi.org/10.24432/C5M89N">Robot Execution Failures</a>, UCI Machine Learning Repository, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. TouchBench uses the Fz channel in the published integer units only.</p>
 </section>
 </main>
-<footer class="frame">TouchBench · Recorded benchtop data only</footer>
+<footer class="frame">
+<p>TouchBench is <a href="https://github.com/Harry0052/touchbench/blob/main/LICENSE">MIT</a> licensed. Recordings: Lopes and Camarinha-Matos, UCI Machine Learning Repository, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+</footer>
 </body>
 </html>
